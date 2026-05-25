@@ -1,0 +1,21 @@
+[
+  {
+    "type": "flight",
+    "date": "2026-02-04",
+    "distance_km": 2140,
+    "CO2_emission_kg": 310.4
+  },
+  {
+    "type": "hotel",
+    "date": "2026-02-05",
+    "nights": 3,
+    "CO2_emission_kg": 84.0
+  },
+  {
+    "type": "car",
+    "date": "2026-02-09",
+    "distance_km": 180,
+    "CO2_emission_kg": 38.7
+  }
+]
+
